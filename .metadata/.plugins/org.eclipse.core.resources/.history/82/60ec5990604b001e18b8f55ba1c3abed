@@ -1,0 +1,9 @@
+package teste.umpraum;
+
+public class NovoClienteAssento1 {
+
+	public static void main(String[] args) {
+		
+		
+	}
+}

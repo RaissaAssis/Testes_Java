@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Encapsulate field &apos;padroes.observer.EventoChegadaAniversariante.momento&apos; in &apos;padroes.observer.EventoChegadaAniversariante&apos;&#x0D;&#x0A;- Original project: &apos;exercicios&apos;&#x0D;&#x0A;- Original element: &apos;padroes.observer.EventoChegadaAniversariante.momento&apos;&#x0D;&#x0A;- Getter method name: &apos;getMomento&apos;&#x0D;&#x0A;- Setter method name: &apos;setMomento&apos;&#x0D;&#x0A;- Field visibility: &apos;public&apos;&#x0D;&#x0A;- Use getter and setter methods in declaring type" comments="false" declaring="true" description="Encapsulate field &apos;momento&apos;" flags="589830" getter="getMomento" id="org.eclipse.jdt.ui.self.encapsulate" input="/src&lt;padroes.observer{EventoChegadaAniversariante.java[EventoChegadaAniversariante^momento" insertion="-1" setter="setMomento" stamp="1686669562587" version="1.0" visibility="1"/>
+</session>
